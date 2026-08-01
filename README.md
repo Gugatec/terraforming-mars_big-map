@@ -1,3 +1,5 @@
+> **Note:** This repository is a personal local fork of [nicolasgramlich/terraforming-mars](https://github.com/nicolasgramlich/terraforming-mars) (`worktree-big-map` branch), pushed here only to run and test locally via Docker. It is not maintained, not affiliated with the upstream projects, and not intended for external use.
+
 # <a name="README"> Terraforming Mars Open-source
 
 <div align="center">
